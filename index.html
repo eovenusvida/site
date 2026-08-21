@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Sistema</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <span>Meu Sistema</span>
+            </div>
+
+            <nav>
+                <a href="#" class="menu-item active">
+                    <span>🏠</span>
+                    Início
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>📊</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>👥</span>
+                    Usuários
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>📋</span>
+                    Relatórios
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>⚙️</span>
+                    Configurações
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>© 2026 Meu Sistema</p>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main">
+
+            <!-- CABEÇALHO -->
+            <header class="header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Bem-vindo ao seu painel de controle.</p>
+                </div>
+
+                <div class="user">
+                    <div class="avatar">U</div>
+
+                    <div>
+                        <strong>Usuário</strong>
+                        <small>Administrador</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- CARDS -->
+            <section class="cards">
+
+                <div class="card">
+                    <div class="card-icon blue">👥</div>
+
+                    <div>
+                        <span>Usuários</span>
+                        <h2>1.248</h2>
+                        <small class="positive">+12% este mês</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon green">💰</div>
+
+                    <div>
+                        <span>Receita</span>
+                        <h2>R$ 24.580</h2>
+                        <small class="positive">+8,5% este mês</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon orange">📦</div>
+
+                    <div>
+                        <span>Pedidos</span>
+                        <h2>356</h2>
+                        <small class="positive">+5,2% este mês</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon red">⚠️</div>
+
+                    <div>
+                        <span>Pendências</span>
+                        <h2>18</h2>
+                        <small class="negative">+2 hoje</small>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ÁREA PRINCIPAL -->
+            <section class="content-grid">
+
+                <!-- FORMULÁRIO -->
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Novo cadastro</h2>
+                            <p>Preencha os dados abaixo.</p>
+                        </div>
+                    </div>
+
+                    <form>
+
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input
+                                type="text"
+                                id="nome"
+                                placeholder="Digite o nome"
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Digite o e-mail"
+                            >
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="telefone">Telefone</label>
+                                <input
+                                    type="tel"
+                                    id="telefone"
+                                    placeholder="(00) 00000-0000"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="categoria">Categoria</label>
+
+                                <select id="categoria">
+                                    <option value="">Selecione</option>
+                                    <option>Administrador</option>
+                                    <option>Cliente</option>
+                                    <option>Funcionário</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="mensagem">Observações</label>
+
+                            <textarea
+                                id="mensagem"
+                                rows="4"
+                                placeholder="Digite uma observação..."
+                            ></textarea>
+                        </div>
+
+
+                        <div class="form-buttons">
+                            <button type="reset" class="btn secondary">
+                                Cancelar
+                            </button>
+
+                            <button type="submit" class="btn primary">
+                                Salvar cadastro
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ATIVIDADES -->
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Atividades recentes</h2>
+                            <p>Últimas atualizações do sistema.</p>
+                        </div>
+
+                        <button class="more-button">•••</button>
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon blue">👤</div>
+
+                        <div class="activity-info">
+                            <strong>Novo usuário cadastrado</strong>
+                            <span>João da Silva</span>
+                            <small>Há 10 minutos</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon green">✓</div>
+
+                        <div class="activity-info">
+                            <strong>Pedido concluído</strong>
+                            <span>Pedido #10254</span>
+                            <small>Há 32 minutos</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon orange">!</div>
+
+                        <div class="activity-info">
+                            <strong>Pagamento pendente</strong>
+                            <span>Pedido #10248</span>
+                            <small>Há 1 hora</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon purple">📄</div>
+
+                        <div class="activity-info">
+                            <strong>Relatório gerado</strong>
+                            <span>Relatório mensal</span>
+                            <small>Há 2 horas</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TABELA -->
+            <section class="panel table-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Últimos usuários</h2>
+                        <p>Lista dos usuários cadastrados recentemente.</p>
+                    </div>
+
+                    <button class="btn primary">
+                        + Novo usuário
+                    </button>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Categoria</th>
+                                <th>Status</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>João da Silva</td>
+                                <td>joao@email.com</td>
+                                <td>Administrador</td>
+                                <td>
+                                    <span class="status active-status">
+                                        Ativo
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="action">Editar</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Maria Oliveira</td>
+                                <td>maria@email.com</td>
+                                <td>Cliente</td>
+                                <td>
+                                    <span class="status active-status">
+                                        Ativo
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="action">Editar</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Pedro Santos</td>
+                                <td>pedro@email.com</td>
+                                <td>Funcionário</td>
+                                <td>
+                                    <span class="status inactive-status">
+                                        Inativo
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="action">Editar</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
